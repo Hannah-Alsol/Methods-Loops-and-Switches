@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JS Demo: Methods, Loops, Switches</title>
+  <style>
+    body {
+      background-color: #ffd6e7; /* baby pink */
+      font-family: "Poppins", sans-serif;
+      text-align: center;
+      padding: 30px;
+      color: #444;
+    }
+
+    h1 {
+      color: #d63384;
+      font-size: 2.5em;
+    }
+
+    .card {
+      background: white;
+      border-radius: 20px;
+      box-shadow: 0px 4px 12px rgba(0, 0, 0, 0.15);
+      margin: 20px auto;
+      padding: 20px;
+      max-width: 400px;
+    }
+
+    button {
+      background-color: #ff85b3;
+      border: none;
+      border-radius: 15px;
+      padding: 10px 20px;
+      color: white;
+      font-size: 1em;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    button:hover {
+      background-color: #ff5c9d;
+    }
+
+    .output {
+      margin-top: 15px;
+      font-size: 1.1em;
+      color: #333;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>🌸 JavaScript Fun 🌸</h1>
+  <div class="card">
+    <p>Click the button to see <b>methods, loops, and switch</b> in action:</p>
+    <button onclick="showDemo()">Run Demo</button>
+    <div class="output" id="output"></div>
+  </div>
+
+  <script>
+    function showDemo() {
+      let output = "";
+
+      // --- Using methods ---
+      let str = "Hello, Coco!";
+      output += "Uppercase: " + str.toUpperCase() + "<br>";
+      output += "Does it include 'Coco'? " + str.includes("Coco") + "<br><br>";
+
+      // --- Using a loop ---
+      output += "<b>Counting with a loop:</b><br>";
+      for (let i = 1; i <= 5; i++) {
+        output += "Number " + i + "<br>";
+      }
+      output += "<br>";
+
+      // --- Using a switch ---
+      let pet = "cat";
+      switch (pet) {
+        case "dog":
+          output += "You chose a 🐶 dog!";
+          break;
+        case "cat":
+          output += "You chose a 🐱 cat!";
+          break;
+        case "bird":
+          output += "You chose a 🐦 bird!";
+          break;
+        default:
+          output += "That’s a cool pet!";
+      }
+
+      document.getElementById("output").innerHTML = output;
+    }
+  </script>
+</body>
+
+</html>
